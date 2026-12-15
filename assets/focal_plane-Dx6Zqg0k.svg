@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="785" height="392" viewBox="0 0 785 392" font-family="Helvetica, Arial, sans-serif">
+<rect width="785" height="392" fill="white"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="427.0" y="26" font-size="15" text-anchor="middle" font-weight="bold">Gaia focal plane (simplified: SM, AF, BP and RP CCDs)</text>
+<text x="127.0" y="60" font-size="11" text-anchor="middle">SM1</text>
+<text x="177.0" y="60" font-size="11" text-anchor="middle">SM2</text>
+<text x="227.0" y="60" font-size="11" text-anchor="middle">AF1</text>
+<text x="277.0" y="60" font-size="11" text-anchor="middle">AF2</text>
+<text x="327.0" y="60" font-size="11" text-anchor="middle">AF3</text>
+<text x="377.0" y="60" font-size="11" text-anchor="middle">AF4</text>
+<text x="427.0" y="60" font-size="11" text-anchor="middle">AF5</text>
+<text x="477.0" y="60" font-size="11" text-anchor="middle">AF6</text>
+<text x="527.0" y="60" font-size="11" text-anchor="middle">AF7</text>
+<text x="577.0" y="60" font-size="11" text-anchor="middle">AF8</text>
+<text x="627.0" y="60" font-size="11" text-anchor="middle">AF9</text>
+<text x="677.0" y="60" font-size="11" text-anchor="middle">BP</text>
+<text x="727.0" y="60" font-size="11" text-anchor="middle">RP</text>
+<text x="95" y="89.0" font-size="11" text-anchor="end">row 1</text>
+<rect x="105" y="70" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="70" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="70" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="655" y="70" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="70" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<text x="95" y="125.0" font-size="11" text-anchor="end">row 2</text>
+<rect x="105" y="106" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="106" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="106" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="655" y="106" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="106" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<text x="95" y="161.0" font-size="11" text-anchor="end">row 3</text>
+<rect x="105" y="142" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="142" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="142" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="655" y="142" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="142" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<text x="95" y="197.0" font-size="11" text-anchor="end">row 4</text>
+<rect x="105" y="178" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="178" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="178" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="178" width="44" height="30" fill="none" stroke="#999" stroke-dasharray="3,3"/>
+<rect x="655" y="178" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="178" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<text x="95" y="233.0" font-size="11" text-anchor="end">row 5</text>
+<rect x="105" y="214" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="214" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="214" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="655" y="214" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="214" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<text x="95" y="269.0" font-size="11" text-anchor="end">row 6</text>
+<rect x="105" y="250" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="250" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="250" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="655" y="250" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="250" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<text x="95" y="305.0" font-size="11" text-anchor="end">row 7</text>
+<rect x="105" y="286" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="155" y="286" width="44" height="30" fill="#cfe3f5" stroke="#555"/>
+<rect x="205" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="255" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="305" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="355" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="405" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="455" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="505" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="555" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="605" y="286" width="44" height="30" fill="#d8ecd0" stroke="#555"/>
+<rect x="655" y="286" width="44" height="30" fill="#c9d4f2" stroke="#555"/>
+<rect x="705" y="286" width="44" height="30" fill="#f4cccc" stroke="#555"/>
+<line x1="105" y1="340" x2="749" y2="340" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="427.0" y="360" font-size="12" text-anchor="middle">along-scan (AL): star images cross the CCDs in this direction</text>
+<line x1="30" y1="316" x2="30" y2="70" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="22" y="193.0" font-size="12" text-anchor="middle" transform="rotate(-90 22 193.0)">across-scan (AC)</text>
+</svg>
