@@ -1,1 +1,0 @@
-import{j as r,S as s}from"./index-D8EeWHsp.js";function t(){return r.jsxs("div",{className:"container",children:[r.jsx("a",{className:"back",href:"/astronomy",children:"← Back to astronomy"}),r.jsx(s,{id:"observatory",title:"Observatory"})]})}export{t as default};
