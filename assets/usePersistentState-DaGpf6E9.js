@@ -1,1 +1,0 @@
-import{r as a}from"./index-nu_Wpr2c.js";function u(t,e){const[r,o]=a.useState(()=>{try{const s=localStorage.getItem(t);if(s!==null)return JSON.parse(s)}catch{}return typeof e=="function"?e():e});return a.useEffect(()=>{try{localStorage.setItem(t,JSON.stringify(r))}catch{}},[t,r]),[r,o]}export{u};
